@@ -43,9 +43,16 @@
 已在 Windows x64 的《梅尔沃放置 2》v0.11.9-alpha.7 测试。面板支持 13 种语言。
 
 1. 备份存档并退出游戏。把 [**Melvor2Aurora-PetCodex-0.1.0-win64.zip**](https://github.com/transbot/Melvor2Aurora-PetCodex/releases/latest) 完整解压到游戏目录外的单独文件夹。压缩包自带 Aurora 加载组件。
-2. 双击 `install.cmd`，选择要安装的游戏版本，保留解压目录。使用命令提示符也可以直接运行 `install.cmd -Target Retail` 安装到正式版，或运行 `install.cmd -Target Playtest` 安装到测试版。若要指定目录，把包含 `Melvor2.exe` 的游戏文件夹拖到 `install.cmd` 上即可。
+2. 双击 `install.cmd`。安装程序会**自动查找 Steam 游戏库**中的《梅尔沃放置 2》。
+
+   - **只找到一份**：确认目录无误，直接按**回车**。
+   - **找到多份**：输入平时玩的版本（正式版或 Playtest 测试版）前面的编号，再按**回车**。不输入编号直接回车会取消操作。
+   - **没找到你玩的版本**：在 Steam 库中右键点击游戏，选择**管理 → 浏览本地文件**，复制包含 `Melvor2.exe` 的文件夹路径。若列出了其他版本，先输入 `M` 并按回车。看到输入目录的提示后，粘贴路径并按回车。
+
 3. 照常启动游戏。在标题界面和离线结算期间，快捷键不生效。切换到另一个 Aurora 独立面板时，前一个面板会自动关闭。
-4. 卸载时先退出游戏，在原解压目录运行 `uninstall.cmd`，选择安装时的游戏版本。每个 Aurora 模块都应单独解压。
+4. 请保留解压目录。卸载时先退出游戏，再在该目录运行 `uninstall.cmd`。卸载程序也会自动查找游戏，请确认选中当初安装的那一份。每个 Aurora 模块都应单独解压。
+
+**其他安装方式** · 在命令提示符中运行 `install.cmd -Target Retail` 安装到正式版，或运行 `install.cmd -Target Playtest` 安装到测试版。也可以把包含 `Melvor2.exe` 的游戏文件夹拖到 `install.cmd` 上。
 
 **语言和更新** · 面板跟随游戏语言。[Aurora 多语言插件](https://github.com/transbot/Melvor2Aurora-Localization)可按需安装。若游戏更新后缺少启动文件，请退出游戏并重新运行安装脚本。如果脚本提示存在未知文件或文件已被修改，请保留报错信息，避免手动覆盖游戏文件。
 
@@ -70,9 +77,16 @@ See which pets you have collected, which ones you are missing and what they do. 
 Tested with Melvor Idle 2 v0.11.9-alpha.7 on Windows x64. The panel supports 13 languages.
 
 1. Back up your saves and exit Melvor Idle 2. Download and extract [**Melvor2Aurora-PetCodex-0.1.0-win64.zip**](https://github.com/transbot/Melvor2Aurora-PetCodex/releases/latest) into its own folder outside the game. The Aurora loader is included.
-2. Double-click `install.cmd` and choose the installation you want. Keep this folder. From Command Prompt, you can instead run `install.cmd -Target Retail` or `install.cmd -Target Playtest`. To choose a path, drag the game folder containing `Melvor2.exe` onto `install.cmd`.
+2. Double-click `install.cmd`. The installer **automatically searches your Steam libraries** for Melvor Idle 2.
+
+   - **One installation** — Check the path and press **Enter** to confirm.
+   - **Several installations** — Type the number next to the version you play (Retail or Playtest) and press **Enter**. Pressing **Enter** alone cancels.
+   - **Your game isn't listed** — In your Steam Library, right-click the game and choose **Manage → Browse local files**. Copy the path to the folder containing `Melvor2.exe`. If other installations are listed, type `M` and press **Enter** first. Paste the path at the folder prompt and press **Enter**.
+
 3. Launch the game as usual. Shortcuts are inactive on the title screen and during offline progress. If another Aurora panel is open, switching panels closes it.
-4. To remove this module, close the game and run `uninstall.cmd` from the same folder. Select the same installation. Keep other Aurora modules in their own folders.
+4. Keep the extracted folder. To uninstall, exit the game and run `uninstall.cmd` from that folder. It also searches your Steam libraries. Confirm the same installation. Keep other Aurora modules in separate folders.
+
+**Optional** · From Command Prompt, run `install.cmd -Target Retail` or `install.cmd -Target Playtest`. You can also drag the game folder containing `Melvor2.exe` onto `install.cmd`.
 
 **Language and updates** · The panel follows the game language. [Aurora Localization](https://github.com/transbot/Melvor2Aurora-Localization) is optional. If a game update removes startup files, close the game and run the installer again. If it reports an unfamiliar or changed file, stop and keep the error message. Avoid overwriting game files by hand.
 
